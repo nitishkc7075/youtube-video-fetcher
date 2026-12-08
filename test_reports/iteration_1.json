@@ -1,0 +1,25 @@
+{
+  "passed": 16,
+  "failed": 0,
+  "bugs": [],
+  "action_items": [],
+  "retest_needed": false,
+  "checks": [
+    {"criterion":"Standard YouTube watch URL","name":"test_tscheck_youtube_urls.py::test_youtube_url_variants_return_oembed_metadata[https://www.youtube.com/watch?v=dQw4w9WgXcQ]","lane":"backend","status":"passed","evidence":"POST /api/fetch returned 200; source_kind=youtube, video_id=dQw4w9WgXcQ, title/channel/embed_url present, duration=null by design."},
+    {"criterion":"Shortened YouTube URL","name":"test_tscheck_youtube_urls.py::test_youtube_url_variants_return_oembed_metadata[https://youtu.be/dQw4w9WgXcQ]","lane":"backend","status":"passed","evidence":"POST /api/fetch returned 200; normalized video_id=dQw4w9WgXcQ and YouTube metadata present."},
+    {"criterion":"YouTube Shorts URL","name":"test_tscheck_youtube_urls.py::test_youtube_url_variants_return_oembed_metadata[https://www.youtube.com/shorts/dQw4w9WgXcQ]","lane":"backend","status":"passed","evidence":"POST /api/fetch returned 200; normalized video_id=dQw4w9WgXcQ and YouTube metadata present."},
+    {"criterion":"Invalid URL handling","name":"test_tscheck_validation.py::test_invalid_url_returns_meaningful_validation_error","lane":"backend","status":"passed","evidence":"POST /api/fetch with not-a-url returned 400 and detail requiring a valid URL/HTTPS."},
+    {"criterion":"Unavailable video handling","name":"test_tscheck_unavailable_youtube.py::test_unavailable_youtube_returns_explicit_error","lane":"backend","status":"passed","evidence":"POST /api/fetch for zzzzzzzzzzz returned 404 with unavailable/private/deleted/restricted detail."},
+    {"criterion":"Authorized direct MP4","name":"test_tscheck_authorized_mp4.py::test_authorized_mp4_is_verified","lane":"backend","status":"passed","evidence":"POST /api/fetch returned 200; source_kind=authorized_direct, content_type=video/mp4, filename ends .mp4."},
+    {"criterion":"MP4 download progress and history","name":"test_tscheck_download.py::test_authorized_mp4_download_streams_nonempty + test_tscheck_history.py::test_completed_download_appears_in_history","lane":"backend","status":"passed","evidence":"POST /api/download returned 200 video stream with non-empty body and attachment; GET /api/history returned matching tscheck-history.mp4 record with bytes_downloaded>0."},
+    {"criterion":"YouTube download protection","name":"test_tscheck_download.py::test_youtube_download_is_rejected","lane":"backend","status":"passed","evidence":"POST /api/download for YouTube returned 403 with downloads disabled detail."},
+    {"criterion":"Standard YouTube watch URL","name":"youtube-standard-watch","lane":"browser","status":"passed","evidence":"Public preview flow loaded title/channel, video-player-embed, protected-download notice, and duration label matching retrieving or time format."},
+    {"criterion":"Shortened YouTube URL","name":"youtube-shortened-url","lane":"browser","status":"passed","evidence":"Local SPA flow loaded result title, official player container, and YouTube source badge."},
+    {"criterion":"YouTube Shorts URL","name":"youtube-shorts-url","lane":"browser","status":"passed","evidence":"Local SPA flow loaded result title, official player container, and YouTube source badge."},
+    {"criterion":"Invalid URL handling","name":"invalid-url-error","lane":"browser","status":"passed","evidence":"Visible error-message-banner showed meaningful valid/HTTPS validation message while app shell remained visible."},
+    {"criterion":"Unavailable video handling","name":"unavailable-youtube-error","lane":"browser","status":"passed","evidence":"Visible error-message-banner showed unavailable/private/deleted/restricted message."},
+    {"criterion":"Authorized direct MP4","name":"authorized-mp4-preview","lane":"browser","status":"passed","evidence":"Result rendered video-player-preview, video/mp4 content label, enabled authorized-download-section button."},
+    {"criterion":"MP4 download progress and history","name":"authorized-mp4-download-history","lane":"browser","status":"passed","evidence":"Download completed at 100%; completion status and sample_640x360.mp4 history record were visible."},
+    {"criterion":"YouTube download protection","name":"youtube-download-protection","lane":"browser","status":"passed","evidence":"Protected-download notice visible and download-media-button count was zero."}
+  ]
+}

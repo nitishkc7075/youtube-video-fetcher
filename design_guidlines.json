@@ -1,0 +1,131 @@
+{
+  "theme": "dark",
+  "archetype": "ARCHETYPE 2: THE PERFORMANCE PRO & PRECISION MEDIA COMMAND",
+  "typography": {
+    "heading_font": "Geist Sans, Outfit, system-ui, sans-serif",
+    "body_font": "Geist Sans, -apple-system, sans-serif",
+    "mono_font": "JetBrains Mono, Geist Mono, monospace",
+    "font_weights": {
+      "display": "font-bold tracking-tight",
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight",
+      "h3": "text-xl sm:text-2xl font-semibold tracking-tight",
+      "h4": "text-lg sm:text-xl font-semibold",
+      "body": "text-base leading-relaxed text-zinc-300",
+      "label": "text-xs font-mono uppercase tracking-[0.2em] text-zinc-400"
+    },
+    "forbidden_fonts": [
+      "Inter for headings",
+      "Space Grotesk for dashboards",
+      "Roboto",
+      "Comic Sans"
+    ]
+  },
+  "colors": {
+    "background": "#090A0F",
+    "surface": "#11131B",
+    "surface_elevated": "#181B26",
+    "surface_glass": "rgba(17, 19, 27, 0.75)",
+    "border": "rgba(255, 255, 255, 0.08)",
+    "border_glow": "rgba(255, 60, 0, 0.35)",
+    "primary": "#FF385C",
+    "primary_hover": "#E02E4F",
+    "secondary": "#22C55E",
+    "accent_cyan": "#06B6D4",
+    "accent_amber": "#F59E0B",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "text_muted": "#71717A",
+    "badge_bg": "rgba(255, 56, 92, 0.12)",
+    "badge_text": "#FF5978"
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-[#11131B]/80 border border-white/10 shadow-2xl shadow-black/40",
+    "tracing_beam": "relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:bg-[radial-gradient(circle_at_50%_0%,rgba(255,56,92,0.15),transparent_70%)]",
+    "grid_borders": "border border-white/[0.08] divide-y divide-white/[0.06]",
+    "noise_texture": "radial-gradient(1200px circle at 50% -20%, rgba(255, 56, 92, 0.15), transparent 60%)",
+    "card_hover": "transition duration-300 hover:border-zinc-500/40 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-red-950/20"
+  },
+  "layout_and_grids": {
+    "hero_layout": "Asymmetric hero with high-impact single-action URL Command Bar, preset chips, and live architecture telemetry badge",
+    "tetris_bento_grid": "grid grid-cols-1 md:grid-cols-12 gap-6",
+    "bento_spans": {
+      "main_fetch_result": "col-span-12 lg:col-span-8",
+      "media_telemetry_card": "col-span-12 lg:col-span-4",
+      "authorized_endpoints_card": "col-span-12 md:col-span-6 lg:col-span-4",
+      "security_compliance_card": "col-span-12 md:col-span-6 lg:col-span-4",
+      "quick_spec_card": "col-span-12 lg:col-span-4"
+    },
+    "history_layout": "Dense data table + card toggle with action triggers (Stream, Re-fetch, Copy URI, Remove Record)",
+    "spacing_scale": "p-4 sm:p-6 lg:p-8, section gaps py-16 sm:py-24"
+  },
+  "image_urls": [
+    {
+      "category": "hero_workspace",
+      "url": "https://images.unsplash.com/photo-1632582204758-5ac65783517a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwzfHxjeWJlciUyMHNvdW5kJTIwcmVjb3JkaW5nJTIwc3R1ZGlvfGVufDB8fHx8MTc5NjI3NzQ1OXww&ixlib=rb-4.1.0&q=85",
+      "description": "High tech dark audio and media workstation display with waveform and audio mastering software"
+    },
+    {
+      "category": "studio_audio_gear",
+      "url": "https://images.unsplash.com/photo-1618609377864-68609b857e90?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwyfHxjeWJlciUyMHNvdW5kJTIwcmVjb3JkaW5nJTIwc3R1ZGlvfGVufDB8fHx8MTc5NjI3NzQ1OXww&ixlib=rb-4.1.0&q=85",
+      "description": "Precision dark audio console mixer with illuminated tactile faders and meters"
+    },
+    {
+      "category": "on_air_neon",
+      "url": "https://images.unsplash.com/photo-1763128734412-e1aa7d71d006?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwzfHxtZWRpYSUyMHN0dWRpbyUyMGRhcmslMjBuZW9ufGVufDB8fHx8MTc5NjI3NzQ1Nnww&ixlib=rb-4.1.0&q=85",
+      "description": "Neon broadcast sign glowing in deep dark ambience"
+    }
+  ],
+  "components_plan": {
+    "Navbar": "Sticky glass navbar with VideoFetch brand, live backend status indicator, documentation link, and authorized test links drawer",
+    "HeroInput": "Command-bar style URL input with auto-paste, clear button, test video presets (YouTube, authorized MP4, authorized MP3 sample), platform detection badge",
+    "VideoCard": "Rich responsive video card containing YouTube embed player or HTML5 audio/video player, official metadata badge, title, channel with avatar/badge, duration pill, video ID tag, and direct action bar",
+    "DownloadManager": "Authorized direct stream downloader with client-side chunk/streaming progress simulation, safe filename preview, content-length meter, format selector, and download trigger",
+    "HistoryPanel": "Searchable, filterable download & fetch audit log with total downloaded byte counter, purge button, and re-trigger action",
+    "SecurityBadgePanel": "SSRF guard status, URL allowlist inspection dialog, rate limiter indicator, and zero-DRM compliance disclosures"
+  },
+  "instructions_to_main_agent": {
+    "frontend_rules": [
+      "Use JavaScript/TypeScript appropriately based on project setup (Vite React). All UI components must be fully interactive with data-testid attributes on every input, button, tab, and card.",
+      "Ensure Dark mode by default: add 'dark' class to html/body or root container.",
+      "Include preset sample buttons in the Hero so evaluation bots and users can immediately test: YouTube URL (e.g. https://www.youtube.com/watch?v=dQw4w9WgXcQ), Authorized Direct MP4 sample (e.g. https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4 or public safe CDN), and Authorized Direct MP3 sample.",
+      "Support official YouTube embed player iframe (https://www.youtube-nocookie.com/embed/{video_id}) for responsive video previews.",
+      "Never use complete transparent background in headers or floating panels: use glassmorphism with backdrop-blur-xl and solid tint (bg-[#11131B]/80).",
+      "Use Sonner for toast notifications when metadata is fetched, direct media is downloaded, or history is cleared.",
+      "Provide complete error handling: invalid URL formats, unsupported platforms, disallowed hosts for download, network timeouts."
+    ],
+    "backend_rules": [
+      "Implement endpoints: POST /api/fetch, POST /api/download, GET /api/history, DELETE /api/history, GET /api/health.",
+      "No Google API key requirement needed: support YouTube metadata via no-key authorized approaches (e.g. YouTube oEmbed API https://www.youtube.com/oembed?url=...&format=json and fallback public scrape/API), as well as direct MP4/MP3 media header inspection.",
+      "SSRF Protection & URL Allowlisting: Validate hosts before issuing HTTP requests. Block private IP ranges (127.0.0.1, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, localhost).",
+      "Authorized Direct Media Streaming: Stream response chunks via StreamingResponse to avoid loading entire files into RAM. Support Range requests and Content-Disposition.",
+      "Store history in SQLite or MongoDB (lib/db.py is ready in codebase) with clear/delete capabilities.",
+      "Provide comprehensive error responses with structured JSON."
+    ],
+    "testing_attributes": {
+      "url_input": "data-testid=\"video-url-input\"",
+      "fetch_button": "data-testid=\"fetch-metadata-button\"",
+      "download_button": "data-testid=\"download-media-button\"",
+      "clear_history_button": "data-testid=\"clear-history-button\"",
+      "history_list": "data-testid=\"download-history-list\"",
+      "history_item": "data-testid=\"download-history-item\"",
+      "video_card": "data-testid=\"video-info-card\"",
+      "video_title": "data-testid=\"video-title\"",
+      "video_channel": "data-testid=\"video-channel\"",
+      "video_duration": "data-testid=\"video-duration\"",
+      "video_player": "data-testid=\"video-player-embed\"",
+      "error_message": "data-testid=\"error-message-banner\"",
+      "health_badge": "data-testid=\"backend-health-badge\""
+    }
+  },
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": {
+    "anti_ai_rules": [
+      "Avoid default Vercel monochrome or generic purple/blue gradients.",
+      "Avoid centering all text blocks. Use asymmetrical layouts and tight typographic hierarchy.",
+      "Never apply universal transition: all. Use specific property transitions.",
+      "Use 2-3x generous spacing between container blocks and cards.",
+      "Ensure all interactive items have clear hover, focus, and disabled states with high contrast.",
+      "Never use emoji icons like 🤖 or 💡. Use Lucide icons (Film, Download, ShieldCheck, HardDrive, History, Flame, Radio, Zap)."
+    ]
+  }
+}
