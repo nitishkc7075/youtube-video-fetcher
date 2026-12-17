@@ -52,3 +52,11 @@ logger = logging.getLogger(__name__)
 # Fold resource routes into the /api router before mounting it as the final app statement.
 api_router.include_router(videofetch_router)
 app.include_router(api_router)
+
+@app.get("/")
+async def root():
+    return {
+        "status": "online",
+        "application": "VideoFetch API",
+        "docs": "/docs"
+    }
